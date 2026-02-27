@@ -1,0 +1,26 @@
+# Compiled Object files
+*.slo
+*.lo
+*.o
+
+# Compiled Dynamic libraries
+*.so
+*.so.[0-9]*
+*.dylib
+*.dll
+*.libs
+*.lib
+
+# Compiled Static libraries
+*.lai
+*.la
+*.a
+
+# CMake build artifacts
+build/
+CMakeCache.txt
+**/CMakeFiles/
+cmake_install.*
+Makefile
+*.cmake
+!CMakeLists.txt

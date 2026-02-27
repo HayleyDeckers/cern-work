@@ -1,0 +1,6 @@
+[submodule "extern/vectorized_types"]
+	path = extern/vectorized_types
+	url = https://github.com/HayleyDeckers/vectorized_types.git
+[submodule "extern/compute_arrays"]
+	path = extern/compute_arrays
+	url = https://github.com/HayleyDeckers/compute_arrays.git
